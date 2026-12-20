@@ -78,72 +78,6 @@ siril/
 - npm or yarn package manager
 - Git
 
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/code-by-adi7/siril.git
-   cd siril
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   # or
-   yarn install
-   ```
-
-3. **Run the development server:**
-   ```bash
-   npm run dev
-   # or
-   yarn dev
-   ```
-
-4. **Open your browser:**
-   Navigate to [http://localhost:3000](http://localhost:3000) to see the application running
-
----
-
-## Development Scripts
-
-```bash
-# Run development server with hot-reload
-npm run dev
-
-# Build for production
-npm run build
-
-# Start production server
-npm start
-
-# Run ESLint to check code quality
-npm run lint
-
-# Fix ESLint issues automatically
-npm run lint:fix
-```
-
----
-
-## Build & Deployment
-
-### Development Build
-The project uses Next.js App Router for optimal performance and modern React patterns.
-
-### Production Build
-```bash
-npm run build
-npm start
-```
-
-### Vercel Deployment
-This project is optimized for [Vercel](https://vercel.com/) deployment:
-
-1. Push your code to GitHub
-2. Connect your GitHub repository to Vercel
-3. Vercel automatically detects Next.js and applies optimal settings
-4. Each push triggers automatic deployment
 
 **Current Deployment:** [https://temp-amber-three.vercel.app/](https://temp-amber-three.vercel.app/)
 
@@ -188,14 +122,7 @@ Code quality rules and linting standards for the project.
 
 ---
 
-## Additional Documentation
 
-- **[CLAUDE.md](./CLAUDE.md)** - Claude AI integration documentation
-- **[AGENTS.md](./AGENTS.md)** - Automated agents configuration
-- **[Next.js Documentation](https://nextjs.org/docs)** - Official Next.js docs
-- **[TypeScript Documentation](https://www.typescriptlang.org/docs/)** - TypeScript reference
-
----
 
 ## Links & Resources
 
@@ -206,21 +133,6 @@ Code quality rules and linting standards for the project.
 
 ---
 
-## Customization
-
-### Modifying Hero Section
-Use the provided Python script to customize the hero section:
-```bash
-python modify_hero.py
-```
-
-### Checking Icons
-Validate icon assets using:
-```bash
-node check-icons.js
-```
-
----
 
 ## License
 
@@ -262,7 +174,3 @@ This portfolio showcases:
 Built with passion for creating engaging digital experiences!
 
 ---
-
-**Last Updated:** July 2026  
-**Next.js Version:** 14+  
-**Node Version:** 16+
