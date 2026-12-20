@@ -52,8 +52,6 @@ siril/
 ├── package.json               # Project dependencies
 ├── package-lock.json          # Dependency lock file
 ├── README.md                  # Original project documentation
-├── CLAUDE.md                  # Claude AI documentation
-├── AGENTS.md                  # Agents documentation
 ├── check-icons.js             # Icon validation script
 ├── modify_hero.py             # Python script for hero section modifications
 └── .gitignore                 # Git ignore rules
